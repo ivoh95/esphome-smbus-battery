@@ -17,6 +17,13 @@ ESPHome component for reading Smart Battery System (SBS) v1.1 compliant battery 
 ## Quick Start
 
 ```yaml
+
+external_components:
+  - source:
+      type: git
+      url: https://github.com/ivoh95/esphome-smbus-battery
+    components: [smbus_battery]
+
 smbus_battery:
   address: 0x0B
   update_interval: 2s
